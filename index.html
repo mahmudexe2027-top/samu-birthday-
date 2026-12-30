@@ -349,6 +349,14 @@
         @keyframes leaf-ans-1 { 0%, 100% { transform: rotate(-5deg) scale(1); } 50% { transform: rotate(5deg) scale(1.1); } }
         @keyframes leaf-ans-2 { 0%, 100% { transform: rotateY(-180deg) rotate(5deg); } 50% { transform: rotateY(-180deg) rotate(0deg) scale(1.1); } }
         @keyframes leaf-ans-3 { 0%, 100% { transform: rotate(-10deg) rotateY(-180deg); } 50% { transform: rotate(-20deg) rotateY(-180deg); } }
+        /* ===== FINAL PAGE IMAGE FIX (style.css er img rule override) ===== */
+        #page-final .final-media-container { flex-shrink: 0; }
+        #page-final .final-anim-img {
+            width: 85% !important; max-width: 320px !important; min-width: 0 !important;
+            height: auto !important; min-height: 0 !important; max-height: none !important;
+            aspect-ratio: auto !important; object-fit: contain !important;
+            margin: 0 auto !important; flex-shrink: 0;
+        }
     </style>
 </head>
 
@@ -374,11 +382,11 @@
             <div class="container pt-5">
                 <div class="row">
                     <div class="col-12 col-xl-6 mx-auto"><img src="img/banner.png" alt=""></div>
-                    <div class="col-12 text-center"><div id="name" class="area">Rishita</div></div>
+                    <div class="col-12 text-center"><div id="name" class="area">Samu</div></div>
                     <div class="col-12 text-center">
                         <div class="type-wrap">
                             <div id="typed-strings" class="typing">
-                                <h2>Happy Birthday <i id="nae">Rishita</i></h2>
+                                <h2>Happy Birthday <i id="nae">Samu</i></h2>
                                 <h2>Have a wonderful day</h2>
                                 <h2>Filled with joy and happiness.</h2>
                             </div>
@@ -412,7 +420,7 @@
                     <rect x="10" y="475.571" fill="#fefae9" width="180" height="4"/>
                 </svg>
             </div>
-            <div class="cake-text"><h1>happy birthday!</h1><p>Rishita</p></div>
+            <div class="cake-text"><h1>happy birthday!</h1><p>Samu</p></div>
         </div>
         <div class="letter-card" id="letter-text"></div>
     </div>
@@ -420,7 +428,7 @@
     <!-- FLOWER PAGE -->
     <div id="page-flower" class="story-page">
         <div class="flower-top-section">
-            <h1 class="flower-title">happy Birthday Rishita</h1>
+            <h1 class="flower-title">happy Birthday Samu</h1>
             <p class="flower-subtitle">This is for You</p>
             <div class="flower-photos-row">
                 <div class="flower-photo-item"><img class="flower-img" src="https://i.imgur.com/DNObrd0.jpeg" alt="flower"></div>
@@ -501,12 +509,12 @@
         <div class="final-media-container">
             <img class="final-anim-img" src="https://i.postimg.cc/CBxCf7vt/HBD-Banner.webp" alt="Image 1">
             <img class="final-anim-img" src="https://i.postimg.cc/tZ4dVkSG/HBD-2-Banner.webp" alt="Image 2">
-            <img class="final-anim-img" src="https://i.imgur.com/QyR478p.jpeg" alt="Rishita Final">
+            <img class="final-anim-img" src="https://i.imgur.com/QyR478p.jpeg" alt="Samu Final">
         </div>
         <p class="final-text" id="final-birthday-wish">
             জন্মদিনের এই বিশেষ দিনে চাই, তোমার জীবনের প্রতিটি মুহূর্ত হোক ভালোবাসায় ভরা, প্রতিটি স্বপ্ন হোক পূরণ।
             তুমি যেমন আছো, ঠিক তেমনই থেকো — উজ্জ্বল, হাসিখুশি, আর সবার মন ভালো করে দেওয়া মানুষ।<br><br>
-            শুভ জন্মদিন, ঋষিতা। 🎉✨
+            শুভ জন্মদিন, সামু। 🎉✨
         </p>
     </div>
 
@@ -882,7 +890,7 @@
 
     // ===== MAIN BIRTHDAY LOGIC =====
     const animationConfig={
-        name:"Rishita",
+        name:"Samu",
         timeline:[
             {type:"greeting",title:"Hi",subtitle:"I really like your name btw!"},
             {type:"countdown",from:3,goText:"🎀"},
@@ -936,7 +944,7 @@
         }
     };
 
-    const letterText=`প্রিয় ঋষিতা,
+    const letterText=`প্রিয় সামু,
 
 রাত এখন ঠিক ১২টা। আজকের আকাশটা যেন একটু বেশি উজ্জ্বল, বাতাসটা একটু বেশি নরম। মনে হচ্ছে, পুরো পৃথিবীই তোমার জন্মদিন উদযাপন করছে।
 
@@ -946,7 +954,7 @@
 ভালো থেকো, হাসিখুশি থেকো, আর নিজের মতো করেই চারপাশকে সুন্দর করে যেও।
 
 Forever Smiling. Forever Shining.
-Happy Birthday, Rishita.
+Happy Birthday, Samu.
 
 — From Someone Who Cares ❤️`;
 
